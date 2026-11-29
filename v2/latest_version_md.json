@@ -1,58 +1,58 @@
 {
-  "code": 200049,
-  "version": "2.8.2",
-  "created_at": "2026-11-06T09:21:06Z",
+  "code": 200050,
+  "version": "2.9",
+  "created_at": "2026-11-29T16:15:38Z",
   "default_cloud_drive": {
     "language": "zh",
-    "link": "https://pan.quark.cn/s/110d6f48eebc?pwd=MQZa",
+    "link": "https://pan.quark.cn/s/a2fbe751cfcd?pwd=qRXA",
     "links": [
       {
-        "name": "夸克网盘（提取码：MQZa）",
-        "link": "https://pan.quark.cn/s/110d6f48eebc?pwd=MQZa"
+        "name": "夸克网盘（提取码：qRXA）",
+        "link": "https://pan.quark.cn/s/a2fbe751cfcd?pwd=qRXA"
       }
     ]
   },
   "cloud_drives": [],
   "files": [
     {
-      "file_name": "ZalithLauncher-2.8.2-arm64-v8a.apk",
-      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.8.2/ZalithLauncher-2.8.2-arm64-v8a.apk",
+      "file_name": "ZalithLauncher-2.9-arm64-v8a.apk",
+      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9/ZalithLauncher-2.9-arm64-v8a.apk",
       "arch": "arm64",
-      "size": 184771868
+      "size": 183739228
     },
     {
-      "file_name": "ZalithLauncher-2.8.2-armeabi-v7a.apk",
-      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.8.2/ZalithLauncher-2.8.2-armeabi-v7a.apk",
+      "file_name": "ZalithLauncher-2.9-armeabi-v7a.apk",
+      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9/ZalithLauncher-2.9-armeabi-v7a.apk",
       "arch": "arm",
-      "size": 176325597
+      "size": 175798061
     },
     {
-      "file_name": "ZalithLauncher-2.8.2-x86.apk",
-      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.8.2/ZalithLauncher-2.8.2-x86.apk",
+      "file_name": "ZalithLauncher-2.9-x86.apk",
+      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9/ZalithLauncher-2.9-x86.apk",
       "arch": "x86",
-      "size": 165669255
+      "size": 164750855
     },
     {
-      "file_name": "ZalithLauncher-2.8.2-x86_64.apk",
-      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.8.2/ZalithLauncher-2.8.2-x86_64.apk",
+      "file_name": "ZalithLauncher-2.9-x86_64.apk",
+      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9/ZalithLauncher-2.9-x86_64.apk",
       "arch": "x86_64",
-      "size": 190899104
+      "size": 189610188
     },
     {
-      "file_name": "ZalithLauncher-2.8.2.apk",
-      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.8.2/ZalithLauncher-2.8.2.apk",
+      "file_name": "ZalithLauncher-2.9.apk",
+      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9/ZalithLauncher-2.9.apk",
       "arch": "all",
-      "size": 372798571
+      "size": 367012251
     }
   ],
   "default_body": {
     "language": "en",
-    "markdown": "## Updates:\r- GP#2188: Added an SFPEW compatibility layer switch for MobileGlues (by @MovTery)\r\r## Changes:\r- GP#2188: Adjusted the position of the reset button in the renderer config dialog (by @MovTery)\r\r## Fixes:\r- GP#2188: Fixed MobileGlues config display not matching what actually takes effect (by @MovTery)\r- GP#2187: Physical mouse button clicks not working on some devices (by @mvanhorn)\r- GP#2194: Flaw in the modpack export filtering mechanism, resulting in possibly incomplete exported files (by @MovTery)\r- GP#2195: Incorrect list height on the Java management screen, causing abnormal background rendering (by @MovTery)\r- GP#2199: Crash on Android 8.x due to text being created and copied off the main thread (by @MovTery)\r- GP#2204: Actively sync SDL gamepad device enumeration, fixing Controlify requiring a gamepad reconnect before passthrough works (by @MovTery)\r- GP#2205: Local cache of server icons never updates (by @MovTery)\r- GP#2206: The disabled state of the original file is now preserved when updating mods (by @MovTery)"
+    "markdown": "## Updates:\r- GP#2245: The launcher now checks the device architecture on startup and refuses to enter if it doesn't match (by @MovTery)\r- GP#2258: Users are now prevented from selecting the external storage root directory when choosing a new game directory (by @MovTery)\r- GP#2259: Renderer information is now displayed in the game info when launching the game (by @MovTery)\r- GP#2265: Implemented natural fading at both ends of the marquee effect (by @MovTery)\r- GP#2285: Updated the built-in JRE environments (by @MovTery)\r  - `Internal-8`: 1.8.0_442 -> 1.8.0_482\r  - `Internal-17`: 17.0.10 -> 17.0.21.1\r  - `Internal-21`: 21.0.1 -> 21.0.13.1\r  - `Internal-25`: 25.0.5 -> 25.0.5.1\r- GP#2305: Added the Addon quick download feature (by @MovTery)\r- GP#2307: Refactored the player model library & optimized performance (by @MovTery)\r- GP#2322: Added the Note Weaver player, supporting playback of NBS note block music (by @MovTery)\r- GP#2324: Added a standalone \"Use System Vulkan Driver\" setting to version config (by @MovTery)\r\r## Refactors:\r- GP#2240: Split up settings persistence management & optimized game layout caching (by @MovTery)\r- GP#2239: Introduced Miuix overscroll effects (by @MovTery)\r- GP#2259: Renderer configuration is now loaded during the initialization phase before launching the game (by @MovTery)\r- GP#2251, GP#2270: Refactored the main interface layout, the player model is now permanently displayed (by @MovTery)\r- GP#2261: Initialization is now performed asynchronously when launching the game or running a Jar, no longer blocking the main thread (by @MovTery)\r- GP#2291, GP#2298: Optimized background blur performance and rendering compatibility (by @MovTery)\r- GP#2309: Removed ineffective surface-level refresh rate voting (by @MovTery)\r\r## Changes:\r- GP#2219: Adapted the welcome screen for watches and other small-screen devices (by @MovTery)\r- GP#2232: Adjusted the sponsorship amount display unit to CNY (by @MovTery)\r- GP#2242: The content manager now remembers the user's sort order (by @MovTery)\r- GP#2246: Adjusted the \"currently selected item\" UI element in lists to a capsule shape (by @MovTery)\r- GP#2266: Sortable components in the renderer config dialog now use drag-to-sort (by @MovTery)\r- GP#2272: Changed the assets download source to prioritize the official source, optimizing download speed (by @xc3qaq)\r- GP#2276: In the mod management screen, tapping the no-mod-loader warning bar now navigates to the \"Modify Version\" page (by @MovTery)\r- GP#2295: Adjusted the layout of the launcher welcome screen (by @MovTery)\r\r## Fixes:\r- GP#2233: The account manager wardrobe dialog exceeding the screen bounds on some devices (by @MovTery)\r- GP#2248: Launcher crash when the player model fails to load (by @MovTery)\r- GP#2258: When selecting a new game directory, the dialog not closing after creating a directory (by @MovTery)\r- GP#2271: The auto JRE selection feature crashing the launcher in specific scenarios (by @MovTery)\r- GP#2262: Run Jar mode now reuses frame buffers in the render loop, eliminating GC storms (by @MovTery)\r- GP#2274: An incompatibility warning is now shown for older game versions when SFPEW is disabled (by @MovTery)\r- GP#2275: Overly long author names in the Addon layouts causing UI misalignment (by @MovTery)\r- GP#2279: The NeoForge early loading window is now only disabled for potential Vulkan backends (by @MovTery)\r- GP#2286: Completed the missing shaderc SPV symbols in LWJGL 3.4.1 (by @MovTery)\r- GP#2292: Fixed busy-waiting in the GLFW frame rate limit wait (by @Eurya0x13)\r  - GP#2296: The frame rate limit wait now compensates for kernel wakeup delay, preventing frame rate loss (by @MovTery)\r- GP#2297: Trailing slash in the auth.mc-user.com server ID preventing the game from launching (by @MovTery)\r- GP#2301: Applied the fullscreen mechanism to all Dialog windows (by @MovTery)\r- GP#2300: Exposed the FFmpeg plugin to the game PATH under standard command names, fixing some mods being unable to use FFmpeg (by @MovTery)\r- GP#2306: Disabled Base64 intrinsics for game runtimes affected by CVE-2026-114938 (by @MovTery)\r- GP#2321: Fixed mod management state loss when entering from the main interface version card (by @MovTery)"
   },
   "bodies": [
     {
       "language": "zh",
-      "markdown": "## 更新发布页\r- [B站](https://www.bilibili.com/read/readlist/rl1103422)，[爱发电](https://ifdian.net/album/40422970d64c11f1a1cd5254001e7c00)，[GitHub](https://github.com/ZalithLauncher/ZalithLauncher2/releases)\r\r\r## 更新：\r- GP#2188：为 MobileGlues 新增 SFPEW 兼容层开关 (by @MovTery)\r\r\r## 调整：\r- GP#2188：调整渲染器配置对话框内重置按钮的位置 (by @MovTery)\r\r\r## 修复：\r- GP#2188：修复 MobileGlues 配置显示与生效不符 (by @MovTery)\r- GP#2187：修复部分设备实体鼠标按键点击无效的问题 (by @mvanhorn)\r- GP#2194：导出整合包的过滤机制缺陷，导致导出文件可能不完整 (by @MovTery)\r- GP#2195：Java 管理屏幕列表高度不正确，导致背景画面异常 (by @MovTery)\r- GP#2199：Android 8.x 未在主线程创建并复制文本导致崩溃 (by @MovTery)\r- GP#2204：主动同步 SDL 手柄设备枚举，修复 Controlify 需重连手柄才能直通 (by @MovTery)\r- GP#2205：服务器图标的本地缓存始终无法更新 (by @MovTery)\r- GP#2206：更新模组时保持原文件的禁用状态 (by @MovTery)\r"
+      "markdown": "## 更新发布页\r- [B站](https://www.bilibili.com/read/readlist/rl1103422)，[爱发电](https://ifdian.net/album/40422970d64c11f1a1cd5254001e7c00)，[GitHub](https://github.com/ZalithLauncher/ZalithLauncher2/releases)\r\r\r## 更新：\r- GP#2245：打开启动器时检查架构是否匹配，不匹配时拒绝进入启动器 (by @MovTery)\r- GP#2258：选择新游戏目录时，禁止用户选择外部存储根目录 (by @MovTery)\r- GP#2259：启动游戏时，在游戏信息内显示渲染器信息 (by @MovTery)\r- GP#2265：为跑马灯效果实现自然的首尾淡化 (by @MovTery)\r- GP#2285：更新 Jre 环境 (by @MovTery)\r  - `Internal-8`：1.8.0_442 -> 1.8.0_482\r  - `Internal-17`：17.0.10 -> 17.0.21.1\r  - `Internal-21`：21.0.1 -> 21.0.13.1\r  - `Internal-25`：25.0.5 -> 25.0.5.1\r- GP#2305：加入快捷 Addon 下载功能 (by @MovTery)\r- GP#2307：重构人物模型库，优化性能 (by @MovTery)\r- GP#2322：添加 NoteWeaver 播放器，支持播放 NBS 音符盒音乐 (by @MovTery)\r- GP#2324：为版本配置添加独立的“使用系统 Vulkan 驱动”设置 (by @MovTery)\r\r\r## 重构：\r- GP#2240：拆分设置项持久化管理，优化游戏布局缓存 (by @MovTery)\r- GP#2239：引入 Miuix 过度滚动效果 (by @MovTery)\r- GP#2259：在启动游戏前的初始化阶段加载渲染器配置 (by @MovTery)\r- GP#2251、GP#2270：重构主界面布局，人物模型常驻显示 (by @MovTery)\r- GP#2261：启动游戏、运行 Jar 时，异步进行初始化，不再卡死主线程 (by @MovTery)\r- GP#2291、GP#2298：优化背景模糊性能与渲染兼容性 (by @MovTery)\r- GP#2309：移除无效的 surface 级刷新率投票 (by @MovTery)\r\r\r## 调整：\r- GP#2219：欢迎页适配手表等小屏设备 (by @MovTery)\r- GP#2232：调整赞助金额显示的单位为 CNY (by @MovTery)\r- GP#2242：记忆用户设定的内容管理器的排序方式 (by @MovTery)\r- GP#2246：调整列表的“当前选择项”的 UI 元素为胶囊 (by @MovTery)\r- GP#2266：渲染器配置对话框内可排序组件调整为拖动排序 (by @MovTery)\r- GP#2272：assets 下载源改为官方源优先，优化下载速度 (by @xc3qaq)\r- GP#2276：模组管理屏幕内，无模组加载器的警告条点击后跳转至“修改版本”页面 (by @MovTery)\r- GP#2295：调整启动器欢迎页面的布局 (by @MovTery)\r\r\r## 修复：\r- GP#2233：账号管理器的衣橱对话框在部分设备上超出屏幕画面 (by @MovTery)\r- GP#2248：玩家模型加载失败时导致启动器崩溃 (by @MovTery)\r- GP#2258：选择新游戏目录时，创建目录后，对话框未关闭 (by @MovTery)\r- GP#2271：自动选择 Jre 功能在特定场景下导致启动器崩溃 (by @MovTery)\r- GP#2262：运行 Jar 模式，渲染循环复用帧缓冲区，消除 GC 风暴 (by @MovTery)\r- GP#2274：SFPEW 关闭时，应对低版本弹出不兼容的提示 (by @MovTery)\r- GP#2275：附加资源布局中，作者栏过长时导致 UI 错位 (by @MovTery)\r- GP#2279：仅在潜在 Vulkan 后端下关闭 NeoForge 早期加载窗口 (by @MovTery)\r- GP#2286：补齐 LWJGL 3.4.1 shaderc 的 SPV 符号 (by @MovTery)\r- GP#2292：修复 GLFW 限帧等待中的忙等 (by @Eurya0x13)\r  - GP#2296：限帧等待补偿内核唤醒延迟造成的帧率损失 (by @MovTery)\r- GP#2297：统一通行证服务器 ID 末尾斜杠导致无法启动游戏 (by @MovTery)\r- GP#2301：将全屏机制套用到所有 Dialog 窗口 (by @MovTery)\r- GP#2300：将 FFmpeg 插件以标准命令名暴露进游戏 PATH，修复部分模组无法使用 FFmpeg 的问题 (by @MovTery)\r- GP#2306：为受 CVE-2026-114938 影响的游戏运行时禁用 Base64 intrinsics (by @MovTery)\r- GP#2321：修复从主界面版本卡片进入时模组管理状态丢失 (by @MovTery)\r"
     }
   ]
 }
