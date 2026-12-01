@@ -1,183 +1,18 @@
 {
-  "month": "2026-11",
+  "month": "2026-12",
   "sponsors": [
     {
       "user": {
-        "name": "一个老皮头",
-        "avatar": "https://pic1.afdiancdn.com/user/bdc2e2ded2ca11f193215254001e7c00/avatar/7db7dd0ac45607ee202f2e8ce80413e9_w1080_h1080_s63.jpeg"
-      },
-      "time": "2026/11/30",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_cA3m",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
-      },
-      "time": "2026/11/30",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_9Nv3",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
-      },
-      "time": "2026/11/29",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_GnUR",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
-      },
-      "time": "2026/11/29",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "少年气",
-        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/f1913cd1985c121bcd4e096c30a1b1ac_w100_h100_s1.jpeg"
-      },
-      "time": "2026/11/29",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "。。。",
-        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/6d6e98c9f1d9d64a6f9c03d8172ecbb2_w132_h132_s4.jpeg"
-      },
-      "time": "2026/11/28",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_9a8c4",
+        "name": "爱发电用户_5d4c7",
         "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
       },
-      "time": "2026/11/28",
+      "time": "2026/12/01",
       "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_a9240",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/28",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "VOiDHUE",
-        "avatar": "https://pic1.afdiancdn.com/user/4d198a48d4a211ee9b7252540025c377/avatar/db82a2bd5e746e9ad3252eb9261c0147_w1080_h1080_s99.jpeg"
-      },
-      "time": "2026/11/28",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱打瓦的凑企鹅",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
-      },
-      "time": "2026/11/28",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_19286",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/27",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_PReg",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
-      },
-      "time": "2026/11/27",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
+        "id": "c4b309b8a69111f08d0352540025c377",
+        "name": "闪闪黄金令牌",
+        "price": 20.0,
+        "total_amount": 20.0,
+        "show_amount": 20.0,
         "count": 1
       }
     },
@@ -198,1281 +33,6 @@
     },
     {
       "user": {
-        "name": "爱发电用户_F4vH",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
-      },
-      "time": "2026/11/24",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "格伦米尔",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
-      },
-      "time": "2026/11/24",
-      "plan": {
-        "id": "",
-        "name": "自选金额",
-        "price": 5.0,
-        "total_amount": 5.0,
-        "show_amount": 5.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "Rainbow",
-        "avatar": "https://pic1.afdiancdn.com/user/1625bb10e74b11f184a95254001e7c00/avatar/633ff4c618602f87216a2476ca03022c_w160_h160_s24.jpeg"
-      },
-      "time": "2026/11/23",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_fmtB",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
-      },
-      "time": "2026/11/22",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_rkTw",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
-      },
-      "time": "2026/11/21",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_d1a41",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/21",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_nT5A",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
-      },
-      "time": "2026/11/21",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_519dc",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/21",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_51c1a",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/19",
-      "plan": {
-        "id": "c4b309b8a69111f08d0352540025c377",
-        "name": "闪闪黄金令牌",
-        "price": 20.0,
-        "total_amount": 20.0,
-        "show_amount": 20.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "Lirun_REV",
-        "avatar": "https://pic1.afdiancdn.com/user/c6cdf98853d411f193e652540025c377/avatar/4350beb0daac42f88f68d47587d715b3_w541_h541_s268.png"
-      },
-      "time": "2026/11/19",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_568e3",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/18",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_21c10",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/18",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_4gWp",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
-      },
-      "time": "2026/11/18",
-      "plan": {
-        "id": "c3a32536a69011f0906052540025c377",
-        "name": "红🐱帽",
-        "price": 10.45,
-        "total_amount": 10.45,
-        "show_amount": 10.45,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "厌",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
-      },
-      "time": "2026/11/18",
-      "plan": {
-        "id": "",
-        "name": "自选金额",
-        "price": 5.0,
-        "total_amount": 5.0,
-        "show_amount": 5.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_809ae",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/17",
-      "plan": {
-        "id": "c4b309b8a69111f08d0352540025c377",
-        "name": "闪闪黄金令牌",
-        "price": 20.0,
-        "total_amount": 20.0,
-        "show_amount": 20.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "青衫忆笙",
-        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/7790300eae89e7e7be0bc0755efef927_w132_h132_s5.jpeg"
-      },
-      "time": "2026/11/17",
-      "plan": {
-        "id": "",
-        "name": "自选金额",
-        "price": 5.0,
-        "total_amount": 5.0,
-        "show_amount": 5.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "45258",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
-      },
-      "time": "2026/11/16",
-      "plan": {
-        "id": "",
-        "name": "自选金额",
-        "price": 5.0,
-        "total_amount": 5.0,
-        "show_amount": 5.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "MC萌新",
-        "avatar": "https://pic1.afdiancdn.com/user/e2d9735ce1cb11f1a77252540025c377/avatar/6550240c76a2f9ad28c04424b4977fae_w560_h500_s49.jpeg"
-      },
-      "time": "2026/11/16",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_b7001",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/16",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_S39r",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
-      },
-      "time": "2026/11/15",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_58a9e",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/15",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "o.O",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
-      },
-      "time": "2026/11/14",
-      "plan": {
-        "id": "c4b309b8a69111f08d0352540025c377",
-        "name": "闪闪黄金令牌",
-        "price": 20.0,
-        "total_amount": 20.0,
-        "show_amount": 20.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_hFDn",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
-      },
-      "time": "2026/11/14",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "10108",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
-      },
-      "time": "2026/11/14",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_XGqx",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
-      },
-      "time": "2026/11/14",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "阮",
-        "avatar": "https://pic1.afdiancdn.com/user/3f98d782dfa011f1b62052540025c377/avatar/a7058ee4e294110d8d2c8919878c235a_w1259_h1259_s761.jpeg"
-      },
-      "time": "2026/11/14",
-      "plan": {
-        "id": "c3a32536a69011f0906052540025c377",
-        "name": "红🐱帽",
-        "price": 10.45,
-        "total_amount": 10.45,
-        "show_amount": 10.45,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "xL1u",
-        "avatar": "https://pic1.afdiancdn.com/user/9772c702e37411eb91d252540025c377/avatar/bde969bc3527d32cc573636b8dfdb8e6_w640_h640_s188.jpg"
-      },
-      "time": "2026/11/12",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_cf697",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/11",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "Anduimy",
-        "avatar": "https://pic1.afdiancdn.com/user/e0184580ed3411f0852e52540025c377/avatar/7d241e4fe44a006a8ad2240e3068e545_w1080_h1080_s101.jpeg"
-      },
-      "time": "2026/11/11",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "夕夕",
-        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/54833ac9e4e489521b182f6a8bc83f8a_w132_h132_s7.jpeg"
-      },
-      "time": "2026/11/10",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "ZhangFuture",
-        "avatar": "https://pic1.afdiancdn.com/user/e09ec656020611f0aa1552540025c377/avatar/6e81547d737965aba543688ec850e595_w743_h1067_s781.png"
-      },
-      "time": "2026/11/10",
-      "plan": {
-        "id": "c4b309b8a69111f08d0352540025c377",
-        "name": "闪闪黄金令牌",
-        "price": 20.0,
-        "total_amount": 20.0,
-        "show_amount": 20.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "Axyu",
-        "avatar": "https://pic1.afdiancdn.com/user/442411d64dba11f1817e52540025c377/avatar/85f8c52b0cdb2d6910007876efaac7a7_w1259_h1259_s693.jpeg"
-      },
-      "time": "2026/11/10",
-      "plan": {
-        "id": "c3a32536a69011f0906052540025c377",
-        "name": "红🐱帽",
-        "price": 10.45,
-        "total_amount": 10.45,
-        "show_amount": 10.45,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "小小伍",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
-      },
-      "time": "2026/11/09",
-      "plan": {
-        "id": "",
-        "name": "自选金额",
-        "price": 5.0,
-        "total_amount": 5.0,
-        "show_amount": 5.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "晴天",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
-      },
-      "time": "2026/11/09",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_TY3w",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
-      },
-      "time": "2026/11/08",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_afb2a",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/08",
-      "plan": {
-        "id": "c4b309b8a69111f08d0352540025c377",
-        "name": "闪闪黄金令牌",
-        "price": 20.0,
-        "total_amount": 20.0,
-        "show_amount": 20.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "某阿魚",
-        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/315a1fc93fae27678e9e4b793461e1b1_w100_h100_s3.jpeg"
-      },
-      "time": "2026/11/08",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "wyz",
-        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/ef1a588567b9523a78756313b52a9892_w100_h100_s2.jpeg"
-      },
-      "time": "2026/11/08",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_6e8bd",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/07",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "杨花共白首",
-        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/7144b1054125037030f24901362851fb_w100_h100_s4.jpeg"
-      },
-      "time": "2026/11/07",
-      "plan": {
-        "id": "c4b309b8a69111f08d0352540025c377",
-        "name": "闪闪黄金令牌",
-        "price": 20.0,
-        "total_amount": 20.0,
-        "show_amount": 20.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_DMmS",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
-      },
-      "time": "2026/11/07",
-      "plan": {
-        "id": "c4b309b8a69111f08d0352540025c377",
-        "name": "闪闪黄金令牌",
-        "price": 20.0,
-        "total_amount": 20.0,
-        "show_amount": 20.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "CloudyYun-mc",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
-      },
-      "time": "2026/11/07",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "ldz",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
-      },
-      "time": "2026/11/07",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_4e8dc",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/07",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "Freeazen 155",
-        "avatar": "https://pic1.afdiancdn.com/user/f7c00a76b9b011f196c252540025c377/avatar/ee34493e8d0e8a52cf00f76bfd69be21_w800_h800_s284.png"
-      },
-      "time": "2026/11/07",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_c34aa",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/07",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_xv3T",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
-      },
-      "time": "2026/11/07",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_98e35",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/07",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "天玑破壁者_机制暴君",
-        "avatar": "https://pic1.afdiancdn.com/user/b6df5280d9ec11f1a9135254001e7c00/avatar/dfe46443ebd327da0275cb74dbc24278_w516_h511_s79.jpeg"
-      },
-      "time": "2026/11/06",
-      "plan": {
-        "id": "",
-        "name": "自选金额",
-        "price": 20.0,
-        "total_amount": 20.0,
-        "show_amount": 20.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "四格S",
-        "avatar": "https://pic1.afdiancdn.com/user/9a16218c82f011f09f6f52540025c377/avatar/bb45e822164a2d8b9bc1d0899643d375_w1080_h1080_s3414.jpg.gif"
-      },
-      "time": "2026/11/06",
-      "plan": {
-        "id": "c4b309b8a69111f08d0352540025c377",
-        "name": "闪闪黄金令牌",
-        "price": 20.0,
-        "total_amount": 20.0,
-        "show_amount": 20.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_qnNw",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
-      },
-      "time": "2026/11/06",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_Ng6M",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
-      },
-      "time": "2026/11/06",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_e176e",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/06",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "无敌",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
-      },
-      "time": "2026/11/05",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_5gdk",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
-      },
-      "time": "2026/11/05",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_3b1fe",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/05",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "Noregret",
-        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/d93ff534f144e6d841988354339aade1_w100_h100_s1.jpeg"
-      },
-      "time": "2026/11/04",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_gynW",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
-      },
-      "time": "2026/11/04",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "核桃仁（人）",
-        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/abc6da4135496919c15d19360f028641_w128_h128_s8.jpeg"
-      },
-      "time": "2026/11/04",
-      "plan": {
-        "id": "c3a32536a69011f0906052540025c377",
-        "name": "红🐱帽",
-        "price": 10.45,
-        "total_amount": 10.45,
-        "show_amount": 10.45,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_760e3",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/04",
-      "plan": {
-        "id": "",
-        "name": "自选金额",
-        "price": 30.0,
-        "total_amount": 30.0,
-        "show_amount": 30.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_f155e",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/04",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "wyh",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
-      },
-      "time": "2026/11/04",
-      "plan": {
-        "id": "",
-        "name": "自选金额",
-        "price": 10.0,
-        "total_amount": 10.0,
-        "show_amount": 10.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_13e34",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/04",
-      "plan": {
-        "id": "",
-        "name": "自选金额",
-        "price": 5.0,
-        "total_amount": 5.0,
-        "show_amount": 5.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_1f35a",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/04",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_3516b",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/04",
-      "plan": {
-        "id": "c3a32536a69011f0906052540025c377",
-        "name": "红🐱帽",
-        "price": 10.45,
-        "total_amount": 10.45,
-        "show_amount": 10.45,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_2e8d1",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/03",
-      "plan": {
-        "id": "",
-        "name": "自选金额",
-        "price": 5.0,
-        "total_amount": 5.0,
-        "show_amount": 5.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_8abcc",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/03",
-      "plan": {
-        "id": "c3a32536a69011f0906052540025c377",
-        "name": "红🐱帽",
-        "price": 10.45,
-        "total_amount": 10.45,
-        "show_amount": 10.45,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_e632b",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/03",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_ade1a",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/03",
-      "plan": {
-        "id": "",
-        "name": "自选金额",
-        "price": 5.0,
-        "total_amount": 5.0,
-        "show_amount": 5.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "脆脆的曲奇",
-        "avatar": "https://pic1.afdiancdn.com/user/10128040d73411f184415254001e7c00/avatar/d271539ace898e342e2a84299a836a61_w1054_h1190_s198.jpeg"
-      },
-      "time": "2026/11/03",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "Fancy",
-        "avatar": "https://pic1.afdiancdn.com/user/06d5db6ccea811efafca52540025c377/avatar/e8126e360702db6a9bb3ed1550567de4_w1272_h1272_s2150.png"
-      },
-      "time": "2026/11/03",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "阿仔",
-        "avatar": "https://pic1.afdiancdn.com/user/ca361494523a11f086675254001e7c00/avatar/941d67deacecb33728b3ce5e9c9d7970_w1400_h640_s1225.png"
-      },
-      "time": "2026/11/03",
-      "plan": {
-        "id": "c4b309b8a69111f08d0352540025c377",
-        "name": "闪闪黄金令牌",
-        "price": 20.0,
-        "total_amount": 20.0,
-        "show_amount": 20.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_8n93",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
-      },
-      "time": "2026/11/03",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_txXW",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "ling141",
-        "avatar": "https://pic1.afdiancdn.com/user/8a9a3e306fa111f093c85254001e7c00/avatar/9bc160e1932fb9553d3a8f74da9c3610_w1080_h1080_s226.jpeg"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c4b309b8a69111f08d0352540025c377",
-        "name": "闪闪黄金令牌",
-        "price": 20.0,
-        "total_amount": 20.0,
-        "show_amount": 20.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_SJTH",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "",
-        "name": "自选金额",
-        "price": 5.0,
-        "total_amount": 5.0,
-        "show_amount": 5.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "Mew～",
-        "avatar": "https://pic1.afdiancdn.com/user/ce280a6a6bb911f09dec52540025c377/avatar/36cf93b48f7aaa50776871ef35e694e0_w1251_h1248_s189.jpeg"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_CVWT",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "",
-        "name": "自选金额",
-        "price": 52.0,
-        "total_amount": 52.0,
-        "show_amount": 52.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "亓才孑",
-        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/33e264cc319af338cd11b2131729065a_w132_h132_s4.jpeg"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "『WEATHER REPORT』",
-        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/9bf4ebaf5816d8e460fd9b69e08f379f_w132_h132_s4.jpeg"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "蔚蓝の天",
-        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/69eeb877df02af620f75b9686ac4e0b5_w132_h132_s7.jpeg"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c4b309b8a69111f08d0352540025c377",
-        "name": "闪闪黄金令牌",
-        "price": 20.0,
-        "total_amount": 20.0,
-        "show_amount": 20.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_jC4e",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "哲学者",
-        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/5eac0a643613758ebe2fd9fd58ef3754_w100_h100_s1.jpeg"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c3a32536a69011f0906052540025c377",
-        "name": "红🐱帽",
-        "price": 10.45,
-        "total_amount": 10.45,
-        "show_amount": 10.45,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_cfe74",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_5f837",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
         "name": "黄铜",
         "avatar": "https://pic1.afdiancdn.com/user/f159253cce6e11f1a99f52540025c377/avatar/5ed88dd4033cd782aaeeddba18ffe81f_w850_h478_s113.jpeg"
       },
@@ -1483,276 +43,6 @@
         "price": 5.2,
         "total_amount": 15.6,
         "show_amount": 15.6,
-        "count": 3
-      }
-    },
-    {
-      "user": {
-        "name": "冉书忆",
-        "avatar": "https://pic1.afdiancdn.com/user/d2b442be6ecf11f1a18852540025c377/avatar/311e31ff14b4eb1d079ea82399784e4c_w1024_h968_s93.jpeg"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "Itsutsugo8204",
-        "avatar": "https://pic1.afdiancdn.com/user/42a24c32c8d311efa0895254001e7c00/avatar/c721be9bcc80b7edcc6faf127dc65da8_w4320_h4320_s2618.jpeg"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_TARK",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c4b309b8a69111f08d0352540025c377",
-        "name": "闪闪黄金令牌",
-        "price": 20.0,
-        "total_amount": 20.0,
-        "show_amount": 20.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "康忆慷",
-        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/8497ff1fa3b1063bb262fe18217ede04_w132_h132_s6.jpeg"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "",
-        "name": "自选金额",
-        "price": 8.88,
-        "total_amount": 8.88,
-        "show_amount": 8.88,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "只会是路人啦",
-        "avatar": "https://pic1.afdiancdn.com/user/60049cc2831c11f0971352540025c377/avatar/a0f9693f8e28d482641a67de8fde3183_w1220_h1220_s241.jpeg"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "回首 已不在",
-        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/70d0f78b4bdd005b315c7df07e2c9dc0_w132_h132_s3.jpeg"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c4b309b8a69111f08d0352540025c377",
-        "name": "闪闪黄金令牌",
-        "price": 20.0,
-        "total_amount": 20.0,
-        "show_amount": 20.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_MwgF",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "紫雾",
-        "avatar": "https://pic1.afdiancdn.com/user/507a5e9831fc11f0b2b252540025c377/avatar/056ddd8c33dfda051ba2346a86bf7d14_w1440_h1440_s992.png"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c3a32536a69011f0906052540025c377",
-        "name": "红🐱帽",
-        "price": 10.45,
-        "total_amount": 10.45,
-        "show_amount": 10.45,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_365d5",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "莫弃",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "櫻下良奈",
-        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/b87c71dcea014adeea5c5c26bb4081af_w100_h100_s5.jpeg"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "王百玔",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "柠枺",
-        "avatar": "https://pic1.afdiancdn.com/user/619ac1be2ef611eea2a052540025c377/avatar/a964ccf844edeaeeb028faa90cc846bb_w1080_h1080_s105.jpeg"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c4b309b8a69111f08d0352540025c377",
-        "name": "闪闪黄金令牌",
-        "price": 20.0,
-        "total_amount": 20.0,
-        "show_amount": 20.0,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "潇落满星",
-        "avatar": "https://pic1.afdiancdn.com/user/2b6e25a8e0d411f0a40352540025c377/avatar/60267cfefecd32a00cb5bb30194dbcd1_w1080_h1080_s138.jpeg"
-      },
-      "time": "2026/11/02",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_95ba8",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-      },
-      "time": "2026/11/01",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "The_XiaoTianY",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
-      },
-      "time": "2026/11/01",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 5.2,
-        "show_amount": 5.2,
-        "count": 1
-      }
-    },
-    {
-      "user": {
-        "name": "Shi_",
-        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/b1defeee57b863bb72fecfefccb46415_w132_h132_s4.jpeg"
-      },
-      "time": "2026/09/25",
-      "plan": {
-        "id": "c1e7e62ea68f11f08f2a52540025c377",
-        "name": "咬过一口的青金石",
-        "price": 5.2,
-        "total_amount": 15.6,
-        "show_amount": 15.6,
-        "count": 3
-      }
-    },
-    {
-      "user": {
-        "name": "爱发电用户_ah4A",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
-      },
-      "time": "2026/09/11",
-      "plan": {
-        "id": "c3a32536a69011f0906052540025c377",
-        "name": "红🐱帽",
-        "price": 10.45,
-        "total_amount": 31.35,
-        "show_amount": 31.35,
         "count": 3
       }
     },
@@ -1773,29 +63,149 @@
     }
   ],
   "last_month": {
-    "month": "2026-10",
+    "month": "2026-11",
     "list": [
       {
         "user": {
-          "name": "巴巴博一统治地球",
-          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/48a0f1d74f1441e1a6fcf4ade4b5cbec_w132_h132_s6.jpeg"
+          "name": "一个老皮头",
+          "avatar": "https://pic1.afdiancdn.com/user/bdc2e2ded2ca11f193215254001e7c00/avatar/7db7dd0ac45607ee202f2e8ce80413e9_w1080_h1080_s63.jpeg"
         },
-        "time": "2026/10/31",
+        "time": "2026/11/30",
         "plan": {
-          "id": "",
-          "name": "自选金额",
-          "price": 5.0,
-          "total_amount": 5.0,
-          "show_amount": 5.0,
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
           "count": 1
         }
       },
       {
         "user": {
-          "name": "爱发电用户_ymEe",
+          "name": "爱发电用户_cA3m",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
+        },
+        "time": "2026/11/30",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_9Nv3",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
+        },
+        "time": "2026/11/29",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_GnUR",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
+        },
+        "time": "2026/11/29",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "少年气",
+          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/f1913cd1985c121bcd4e096c30a1b1ac_w100_h100_s1.jpeg"
+        },
+        "time": "2026/11/29",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "。。。",
+          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/6d6e98c9f1d9d64a6f9c03d8172ecbb2_w132_h132_s4.jpeg"
+        },
+        "time": "2026/11/28",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_9a8c4",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/28",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_a9240",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/28",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "VOiDHUE",
+          "avatar": "https://pic1.afdiancdn.com/user/4d198a48d4a211ee9b7252540025c377/avatar/db82a2bd5e746e9ad3252eb9261c0147_w1080_h1080_s99.jpeg"
+        },
+        "time": "2026/11/28",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱打瓦的凑企鹅",
           "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
         },
-        "time": "2026/10/31",
+        "time": "2026/11/28",
         "plan": {
           "id": "c1e7e62ea68f11f08f2a52540025c377",
           "name": "咬过一口的青金石",
@@ -1807,85 +217,10 @@
       },
       {
         "user": {
-          "name": "唉咦耶咦耶",
-          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/3d6cbe765c82e21bb7caa538b299323b_w100_h100_s3.jpeg"
-        },
-        "time": "2026/10/30",
-        "plan": {
-          "id": "c1e7e62ea68f11f08f2a52540025c377",
-          "name": "咬过一口的青金石",
-          "price": 5.2,
-          "total_amount": 5.2,
-          "show_amount": 5.2,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "XIAO BAI",
-          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
-        },
-        "time": "2026/10/30",
-        "plan": {
-          "id": "c1e7e62ea68f11f08f2a52540025c377",
-          "name": "咬过一口的青金石",
-          "price": 5.2,
-          "total_amount": 5.2,
-          "show_amount": 5.2,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "爱发电用户_08b72",
+          "name": "爱发电用户_19286",
           "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
         },
-        "time": "2026/10/26",
-        "plan": {
-          "id": "",
-          "name": "自选金额",
-          "price": 5.0,
-          "total_amount": 5.0,
-          "show_amount": 5.0,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "爱发电用户_4d863",
-          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-        },
-        "time": "2026/10/24",
-        "plan": {
-          "id": "",
-          "name": "自选金额",
-          "price": 5.0,
-          "total_amount": 5.0,
-          "show_amount": 5.0,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "信息",
-          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
-        },
-        "time": "2026/10/23",
-        "plan": {
-          "id": "c3a32536a69011f0906052540025c377",
-          "name": "红🐱帽",
-          "price": 10.45,
-          "total_amount": 10.45,
-          "show_amount": 10.45,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "予墨清澜723",
-          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
-        },
-        "time": "2026/10/22",
+        "time": "2026/11/27",
         "plan": {
           "id": "c1e7e62ea68f11f08f2a52540025c377",
           "name": "咬过一口的青金石",
@@ -1897,190 +232,10 @@
       },
       {
         "user": {
-          "name": "爱发电用户_H9xF",
-          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
-        },
-        "time": "2026/10/21",
-        "plan": {
-          "id": "",
-          "name": "自选金额",
-          "price": 5.0,
-          "total_amount": 5.0,
-          "show_amount": 5.0,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "林禾初",
-          "avatar": "https://pic1.afdiancdn.com/user/31662b685d8f11f08df852540025c377/avatar/b9fc462240ae733ba11776cdf8b3a0d1_w720_h720_s62.jpeg"
-        },
-        "time": "2026/10/21",
-        "plan": {
-          "id": "c1e7e62ea68f11f08f2a52540025c377",
-          "name": "咬过一口的青金石",
-          "price": 5.2,
-          "total_amount": 5.2,
-          "show_amount": 5.2,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "爱发电用户_d076a",
-          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-        },
-        "time": "2026/10/21",
-        "plan": {
-          "id": "c1e7e62ea68f11f08f2a52540025c377",
-          "name": "咬过一口的青金石",
-          "price": 5.2,
-          "total_amount": 5.2,
-          "show_amount": 5.2,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "爱发电用户_hd4Q",
-          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
-        },
-        "time": "2026/10/20",
-        "plan": {
-          "id": "c1e7e62ea68f11f08f2a52540025c377",
-          "name": "咬过一口的青金石",
-          "price": 5.2,
-          "total_amount": 5.2,
-          "show_amount": 5.2,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "雅相",
-          "avatar": "https://pic1.afdiancdn.com/user/094d153ab21a11f08f1d5254001e7c00/avatar/2c3ff42c9485f825ce24c7cfadc18777_w1080_h1080_s717.png"
-        },
-        "time": "2026/10/20",
-        "plan": {
-          "id": "c3a32536a69011f0906052540025c377",
-          "name": "红🐱帽",
-          "price": 10.45,
-          "total_amount": 10.45,
-          "show_amount": 10.45,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "昵称",
-          "avatar": "https://pic1.afdiancdn.com/user/07e6ab38cb8d11f1954c52540025c377/avatar/c5c57bfd62162abb9e9814097fbb6466_w940_h940_s75.jpeg"
-        },
-        "time": "2026/10/19",
-        "plan": {
-          "id": "c3a32536a69011f0906052540025c377",
-          "name": "红🐱帽",
-          "price": 10.45,
-          "total_amount": 10.45,
-          "show_amount": 10.45,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "QeLᴗ.ᴗ",
-          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/7b7c58fdb290ac2efb0ba44169dc53d9_w100_h100_s3.jpeg"
-        },
-        "time": "2026/10/18",
-        "plan": {
-          "id": "c1e7e62ea68f11f08f2a52540025c377",
-          "name": "咬过一口的青金石",
-          "price": 5.2,
-          "total_amount": 5.2,
-          "show_amount": 5.2,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "吾爱吃牛奶",
-          "avatar": "https://pic1.afdiancdn.com/user/7b5cb820de2011efa8db52540025c377/avatar/b697dbfea884ee78052d13cbb509e135_w999_h999_s32.jpeg"
-        },
-        "time": "2026/10/17",
-        "plan": {
-          "id": "c1e7e62ea68f11f08f2a52540025c377",
-          "name": "咬过一口的青金石",
-          "price": 5.2,
-          "total_amount": 5.2,
-          "show_amount": 5.2,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "小林xiaolin",
-          "avatar": "https://pic1.afdiancdn.com/user/31e7d6d40d8511edb0a752540025c377/avatar/a06afa728c8ae90deb130a070ce54b98_w1079_h1080_s94.jpeg"
-        },
-        "time": "2026/10/15",
-        "plan": {
-          "id": "c4b309b8a69111f08d0352540025c377",
-          "name": "闪闪黄金令牌",
-          "price": 20.0,
-          "total_amount": 20.0,
-          "show_amount": 20.0,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "无",
-          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/a8357094801e304d6a155f28743898de_w132_h132_s8.jpeg"
-        },
-        "time": "2026/10/15",
-        "plan": {
-          "id": "c1e7e62ea68f11f08f2a52540025c377",
-          "name": "咬过一口的青金石",
-          "price": 5.2,
-          "total_amount": 5.2,
-          "show_amount": 5.2,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "安兔兔",
-          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
-        },
-        "time": "2026/10/11",
-        "plan": {
-          "id": "c1e7e62ea68f11f08f2a52540025c377",
-          "name": "咬过一口的青金石",
-          "price": 5.2,
-          "total_amount": 5.2,
-          "show_amount": 5.2,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "爱发电用户_08b72",
-          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-        },
-        "time": "2026/10/11",
-        "plan": {
-          "id": "",
-          "name": "自选金额",
-          "price": 5.0,
-          "total_amount": 5.0,
-          "show_amount": 5.0,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "爱发电用户_VmB6",
+          "name": "爱发电用户_PReg",
           "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
         },
-        "time": "2026/10/11",
+        "time": "2026/11/27",
         "plan": {
           "id": "c1e7e62ea68f11f08f2a52540025c377",
           "name": "咬过一口的青金石",
@@ -2092,55 +247,25 @@
       },
       {
         "user": {
-          "name": "爱发电用户_44c8c",
-          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-        },
-        "time": "2026/10/11",
-        "plan": {
-          "id": "c1e7e62ea68f11f08f2a52540025c377",
-          "name": "咬过一口的青金石",
-          "price": 5.2,
-          "total_amount": 5.2,
-          "show_amount": 5.2,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "Augenstern",
-          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/a8958f8562a59d39478250daebb45d1a_w100_h100_s2.jpeg"
-        },
-        "time": "2026/10/10",
-        "plan": {
-          "id": "c4b309b8a69111f08d0352540025c377",
-          "name": "闪闪黄金令牌",
-          "price": 20.0,
-          "total_amount": 20.0,
-          "show_amount": 20.0,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "陈",
+          "name": "爱发电用户_bDqg",
           "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
         },
-        "time": "2026/10/08",
+        "time": "2026/11/27",
         "plan": {
           "id": "c1e7e62ea68f11f08f2a52540025c377",
           "name": "咬过一口的青金石",
           "price": 5.2,
-          "total_amount": 5.2,
-          "show_amount": 5.2,
-          "count": 1
+          "total_amount": 15.6,
+          "show_amount": 15.6,
+          "count": 3
         }
       },
       {
         "user": {
-          "name": "爱发电用户_a1bd3",
-          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+          "name": "爱发电用户_F4vH",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
         },
-        "time": "2026/10/08",
+        "time": "2026/11/24",
         "plan": {
           "id": "c1e7e62ea68f11f08f2a52540025c377",
           "name": "咬过一口的青金石",
@@ -2152,85 +277,1510 @@
       },
       {
         "user": {
-          "name": "一个致力于让手机软件的无名氏",
-          "avatar": "https://pic1.afdiancdn.com/user/1d845244c1f911f1902852540025c377/avatar/ddfcc044460e096a1e9e8dd6ea7117db_w872_h1906_s1468.jpeg"
-        },
-        "time": "2026/10/07",
-        "plan": {
-          "id": "c1e7e62ea68f11f08f2a52540025c377",
-          "name": "咬过一口的青金石",
-          "price": 5.2,
-          "total_amount": 5.2,
-          "show_amount": 5.2,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "ciallo",
-          "avatar": "https://pic1.afdiancdn.com/user/5f5d1b8a9dcb11f187225254001e7c00/avatar/ce7e89431e4684ebe20cb79c4fc3f534_w1272_h1272_s580.png"
-        },
-        "time": "2026/10/06",
-        "plan": {
-          "id": "c1e7e62ea68f11f08f2a52540025c377",
-          "name": "咬过一口的青金石",
-          "price": 5.2,
-          "total_amount": 5.2,
-          "show_amount": 5.2,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "爱发电用户_afec6",
-          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-        },
-        "time": "2026/10/06",
-        "plan": {
-          "id": "c1e7e62ea68f11f08f2a52540025c377",
-          "name": "咬过一口的青金石",
-          "price": 5.2,
-          "total_amount": 5.2,
-          "show_amount": 5.2,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "爱发电用户_52228",
-          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-        },
-        "time": "2026/10/06",
-        "plan": {
-          "id": "c1e7e62ea68f11f08f2a52540025c377",
-          "name": "咬过一口的青金石",
-          "price": 5.2,
-          "total_amount": 5.2,
-          "show_amount": 5.2,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "ZhiXiaoXuanQAQ",
-          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/0e7e1962aae38ace065f8b9173555ee4_w100_h100_s1.jpeg"
-        },
-        "time": "2026/10/05",
-        "plan": {
-          "id": "c1e7e62ea68f11f08f2a52540025c377",
-          "name": "咬过一口的青金石",
-          "price": 5.2,
-          "total_amount": 5.2,
-          "show_amount": 5.2,
-          "count": 1
-        }
-      },
-      {
-        "user": {
-          "name": "爱发电用户_gFw9",
+          "name": "格伦米尔",
           "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
         },
-        "time": "2026/10/01",
+        "time": "2026/11/24",
+        "plan": {
+          "id": "",
+          "name": "自选金额",
+          "price": 5.0,
+          "total_amount": 5.0,
+          "show_amount": 5.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "Rainbow",
+          "avatar": "https://pic1.afdiancdn.com/user/1625bb10e74b11f184a95254001e7c00/avatar/633ff4c618602f87216a2476ca03022c_w160_h160_s24.jpeg"
+        },
+        "time": "2026/11/23",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_fmtB",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
+        },
+        "time": "2026/11/22",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_rkTw",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
+        },
+        "time": "2026/11/21",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_d1a41",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/21",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_nT5A",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
+        },
+        "time": "2026/11/21",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_519dc",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/21",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_51c1a",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/19",
+        "plan": {
+          "id": "c4b309b8a69111f08d0352540025c377",
+          "name": "闪闪黄金令牌",
+          "price": 20.0,
+          "total_amount": 20.0,
+          "show_amount": 20.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "Lirun_REV",
+          "avatar": "https://pic1.afdiancdn.com/user/c6cdf98853d411f193e652540025c377/avatar/4350beb0daac42f88f68d47587d715b3_w541_h541_s268.png"
+        },
+        "time": "2026/11/19",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_568e3",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/18",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_21c10",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/18",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_4gWp",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
+        },
+        "time": "2026/11/18",
+        "plan": {
+          "id": "c3a32536a69011f0906052540025c377",
+          "name": "红🐱帽",
+          "price": 10.45,
+          "total_amount": 10.45,
+          "show_amount": 10.45,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "厌",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
+        },
+        "time": "2026/11/18",
+        "plan": {
+          "id": "",
+          "name": "自选金额",
+          "price": 5.0,
+          "total_amount": 5.0,
+          "show_amount": 5.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_809ae",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/17",
+        "plan": {
+          "id": "c4b309b8a69111f08d0352540025c377",
+          "name": "闪闪黄金令牌",
+          "price": 20.0,
+          "total_amount": 20.0,
+          "show_amount": 20.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "青衫忆笙",
+          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/7790300eae89e7e7be0bc0755efef927_w132_h132_s5.jpeg"
+        },
+        "time": "2026/11/17",
+        "plan": {
+          "id": "",
+          "name": "自选金额",
+          "price": 5.0,
+          "total_amount": 5.0,
+          "show_amount": 5.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "45258",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
+        },
+        "time": "2026/11/16",
+        "plan": {
+          "id": "",
+          "name": "自选金额",
+          "price": 5.0,
+          "total_amount": 5.0,
+          "show_amount": 5.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "MC萌新",
+          "avatar": "https://pic1.afdiancdn.com/user/e2d9735ce1cb11f1a77252540025c377/avatar/6550240c76a2f9ad28c04424b4977fae_w560_h500_s49.jpeg"
+        },
+        "time": "2026/11/16",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_b7001",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/16",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_S39r",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
+        },
+        "time": "2026/11/15",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_58a9e",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/15",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "o.O",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
+        },
+        "time": "2026/11/14",
+        "plan": {
+          "id": "c4b309b8a69111f08d0352540025c377",
+          "name": "闪闪黄金令牌",
+          "price": 20.0,
+          "total_amount": 20.0,
+          "show_amount": 20.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_hFDn",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
+        },
+        "time": "2026/11/14",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "10108",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
+        },
+        "time": "2026/11/14",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_XGqx",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
+        },
+        "time": "2026/11/14",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "阮",
+          "avatar": "https://pic1.afdiancdn.com/user/3f98d782dfa011f1b62052540025c377/avatar/a7058ee4e294110d8d2c8919878c235a_w1259_h1259_s761.jpeg"
+        },
+        "time": "2026/11/14",
+        "plan": {
+          "id": "c3a32536a69011f0906052540025c377",
+          "name": "红🐱帽",
+          "price": 10.45,
+          "total_amount": 10.45,
+          "show_amount": 10.45,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "xL1u",
+          "avatar": "https://pic1.afdiancdn.com/user/9772c702e37411eb91d252540025c377/avatar/bde969bc3527d32cc573636b8dfdb8e6_w640_h640_s188.jpg"
+        },
+        "time": "2026/11/12",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_cf697",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/11",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "Anduimy",
+          "avatar": "https://pic1.afdiancdn.com/user/e0184580ed3411f0852e52540025c377/avatar/7d241e4fe44a006a8ad2240e3068e545_w1080_h1080_s101.jpeg"
+        },
+        "time": "2026/11/11",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "夕夕",
+          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/54833ac9e4e489521b182f6a8bc83f8a_w132_h132_s7.jpeg"
+        },
+        "time": "2026/11/10",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "ZhangFuture",
+          "avatar": "https://pic1.afdiancdn.com/user/e09ec656020611f0aa1552540025c377/avatar/6e81547d737965aba543688ec850e595_w743_h1067_s781.png"
+        },
+        "time": "2026/11/10",
+        "plan": {
+          "id": "c4b309b8a69111f08d0352540025c377",
+          "name": "闪闪黄金令牌",
+          "price": 20.0,
+          "total_amount": 20.0,
+          "show_amount": 20.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "Axyu",
+          "avatar": "https://pic1.afdiancdn.com/user/442411d64dba11f1817e52540025c377/avatar/85f8c52b0cdb2d6910007876efaac7a7_w1259_h1259_s693.jpeg"
+        },
+        "time": "2026/11/10",
+        "plan": {
+          "id": "c3a32536a69011f0906052540025c377",
+          "name": "红🐱帽",
+          "price": 10.45,
+          "total_amount": 10.45,
+          "show_amount": 10.45,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "小小伍",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
+        },
+        "time": "2026/11/09",
+        "plan": {
+          "id": "",
+          "name": "自选金额",
+          "price": 5.0,
+          "total_amount": 5.0,
+          "show_amount": 5.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "晴天",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
+        },
+        "time": "2026/11/09",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_TY3w",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
+        },
+        "time": "2026/11/08",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_afb2a",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/08",
+        "plan": {
+          "id": "c4b309b8a69111f08d0352540025c377",
+          "name": "闪闪黄金令牌",
+          "price": 20.0,
+          "total_amount": 20.0,
+          "show_amount": 20.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "某阿魚",
+          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/315a1fc93fae27678e9e4b793461e1b1_w100_h100_s3.jpeg"
+        },
+        "time": "2026/11/08",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "wyz",
+          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/ef1a588567b9523a78756313b52a9892_w100_h100_s2.jpeg"
+        },
+        "time": "2026/11/08",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_6e8bd",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/07",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "杨花共白首",
+          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/7144b1054125037030f24901362851fb_w100_h100_s4.jpeg"
+        },
+        "time": "2026/11/07",
+        "plan": {
+          "id": "c4b309b8a69111f08d0352540025c377",
+          "name": "闪闪黄金令牌",
+          "price": 20.0,
+          "total_amount": 20.0,
+          "show_amount": 20.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_DMmS",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
+        },
+        "time": "2026/11/07",
+        "plan": {
+          "id": "c4b309b8a69111f08d0352540025c377",
+          "name": "闪闪黄金令牌",
+          "price": 20.0,
+          "total_amount": 20.0,
+          "show_amount": 20.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "CloudyYun-mc",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
+        },
+        "time": "2026/11/07",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "ldz",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
+        },
+        "time": "2026/11/07",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_4e8dc",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/07",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "Freeazen 155",
+          "avatar": "https://pic1.afdiancdn.com/user/f7c00a76b9b011f196c252540025c377/avatar/ee34493e8d0e8a52cf00f76bfd69be21_w800_h800_s284.png"
+        },
+        "time": "2026/11/07",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_c34aa",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/07",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_xv3T",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
+        },
+        "time": "2026/11/07",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_98e35",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/07",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "天玑破壁者_机制暴君",
+          "avatar": "https://pic1.afdiancdn.com/user/b6df5280d9ec11f1a9135254001e7c00/avatar/dfe46443ebd327da0275cb74dbc24278_w516_h511_s79.jpeg"
+        },
+        "time": "2026/11/06",
+        "plan": {
+          "id": "",
+          "name": "自选金额",
+          "price": 20.0,
+          "total_amount": 20.0,
+          "show_amount": 20.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "四格S",
+          "avatar": "https://pic1.afdiancdn.com/user/9a16218c82f011f09f6f52540025c377/avatar/bb45e822164a2d8b9bc1d0899643d375_w1080_h1080_s3414.jpg.gif"
+        },
+        "time": "2026/11/06",
+        "plan": {
+          "id": "c4b309b8a69111f08d0352540025c377",
+          "name": "闪闪黄金令牌",
+          "price": 20.0,
+          "total_amount": 20.0,
+          "show_amount": 20.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_qnNw",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
+        },
+        "time": "2026/11/06",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_Ng6M",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
+        },
+        "time": "2026/11/06",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_e176e",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/06",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "无敌",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
+        },
+        "time": "2026/11/05",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_5gdk",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
+        },
+        "time": "2026/11/05",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_3b1fe",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/05",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "Noregret",
+          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/d93ff534f144e6d841988354339aade1_w100_h100_s1.jpeg"
+        },
+        "time": "2026/11/04",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_gynW",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
+        },
+        "time": "2026/11/04",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "核桃仁（人）",
+          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/abc6da4135496919c15d19360f028641_w128_h128_s8.jpeg"
+        },
+        "time": "2026/11/04",
+        "plan": {
+          "id": "c3a32536a69011f0906052540025c377",
+          "name": "红🐱帽",
+          "price": 10.45,
+          "total_amount": 10.45,
+          "show_amount": 10.45,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_760e3",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/04",
+        "plan": {
+          "id": "",
+          "name": "自选金额",
+          "price": 30.0,
+          "total_amount": 30.0,
+          "show_amount": 30.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_f155e",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/04",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "wyh",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
+        },
+        "time": "2026/11/04",
+        "plan": {
+          "id": "",
+          "name": "自选金额",
+          "price": 10.0,
+          "total_amount": 10.0,
+          "show_amount": 10.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_13e34",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/04",
+        "plan": {
+          "id": "",
+          "name": "自选金额",
+          "price": 5.0,
+          "total_amount": 5.0,
+          "show_amount": 5.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_1f35a",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/04",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_3516b",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/04",
+        "plan": {
+          "id": "c3a32536a69011f0906052540025c377",
+          "name": "红🐱帽",
+          "price": 10.45,
+          "total_amount": 10.45,
+          "show_amount": 10.45,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_2e8d1",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/03",
+        "plan": {
+          "id": "",
+          "name": "自选金额",
+          "price": 5.0,
+          "total_amount": 5.0,
+          "show_amount": 5.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_8abcc",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/03",
+        "plan": {
+          "id": "c3a32536a69011f0906052540025c377",
+          "name": "红🐱帽",
+          "price": 10.45,
+          "total_amount": 10.45,
+          "show_amount": 10.45,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_e632b",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/03",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_ade1a",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/03",
+        "plan": {
+          "id": "",
+          "name": "自选金额",
+          "price": 5.0,
+          "total_amount": 5.0,
+          "show_amount": 5.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "脆脆的曲奇",
+          "avatar": "https://pic1.afdiancdn.com/user/10128040d73411f184415254001e7c00/avatar/d271539ace898e342e2a84299a836a61_w1054_h1190_s198.jpeg"
+        },
+        "time": "2026/11/03",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "Fancy",
+          "avatar": "https://pic1.afdiancdn.com/user/06d5db6ccea811efafca52540025c377/avatar/e8126e360702db6a9bb3ed1550567de4_w1272_h1272_s2150.png"
+        },
+        "time": "2026/11/03",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "阿仔",
+          "avatar": "https://pic1.afdiancdn.com/user/ca361494523a11f086675254001e7c00/avatar/941d67deacecb33728b3ce5e9c9d7970_w1400_h640_s1225.png"
+        },
+        "time": "2026/11/03",
+        "plan": {
+          "id": "c4b309b8a69111f08d0352540025c377",
+          "name": "闪闪黄金令牌",
+          "price": 20.0,
+          "total_amount": 20.0,
+          "show_amount": 20.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_8n93",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
+        },
+        "time": "2026/11/03",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_txXW",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "ling141",
+          "avatar": "https://pic1.afdiancdn.com/user/8a9a3e306fa111f093c85254001e7c00/avatar/9bc160e1932fb9553d3a8f74da9c3610_w1080_h1080_s226.jpeg"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c4b309b8a69111f08d0352540025c377",
+          "name": "闪闪黄金令牌",
+          "price": 20.0,
+          "total_amount": 20.0,
+          "show_amount": 20.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_SJTH",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "",
+          "name": "自选金额",
+          "price": 5.0,
+          "total_amount": 5.0,
+          "show_amount": 5.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "Mew～",
+          "avatar": "https://pic1.afdiancdn.com/user/ce280a6a6bb911f09dec52540025c377/avatar/36cf93b48f7aaa50776871ef35e694e0_w1251_h1248_s189.jpeg"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_CVWT",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "",
+          "name": "自选金额",
+          "price": 52.0,
+          "total_amount": 52.0,
+          "show_amount": 52.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "亓才孑",
+          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/33e264cc319af338cd11b2131729065a_w132_h132_s4.jpeg"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "『WEATHER REPORT』",
+          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/9bf4ebaf5816d8e460fd9b69e08f379f_w132_h132_s4.jpeg"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "蔚蓝の天",
+          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/69eeb877df02af620f75b9686ac4e0b5_w132_h132_s7.jpeg"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c4b309b8a69111f08d0352540025c377",
+          "name": "闪闪黄金令牌",
+          "price": 20.0,
+          "total_amount": 20.0,
+          "show_amount": 20.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_jC4e",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "哲学者",
+          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/5eac0a643613758ebe2fd9fd58ef3754_w100_h100_s1.jpeg"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c3a32536a69011f0906052540025c377",
+          "name": "红🐱帽",
+          "price": 10.45,
+          "total_amount": 10.45,
+          "show_amount": 10.45,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_cfe74",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_5f837",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "黄铜",
+          "avatar": "https://pic1.afdiancdn.com/user/f159253cce6e11f1a99f52540025c377/avatar/5ed88dd4033cd782aaeeddba18ffe81f_w850_h478_s113.jpeg"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 15.6,
+          "show_amount": 15.6,
+          "count": 3
+        }
+      },
+      {
+        "user": {
+          "name": "冉书忆",
+          "avatar": "https://pic1.afdiancdn.com/user/d2b442be6ecf11f1a18852540025c377/avatar/311e31ff14b4eb1d079ea82399784e4c_w1024_h968_s93.jpeg"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "Itsutsugo8204",
+          "avatar": "https://pic1.afdiancdn.com/user/42a24c32c8d311efa0895254001e7c00/avatar/c721be9bcc80b7edcc6faf127dc65da8_w4320_h4320_s2618.jpeg"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_TARK",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c4b309b8a69111f08d0352540025c377",
+          "name": "闪闪黄金令牌",
+          "price": 20.0,
+          "total_amount": 20.0,
+          "show_amount": 20.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "康忆慷",
+          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/8497ff1fa3b1063bb262fe18217ede04_w132_h132_s6.jpeg"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "",
+          "name": "自选金额",
+          "price": 8.88,
+          "total_amount": 8.88,
+          "show_amount": 8.88,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "只会是路人啦",
+          "avatar": "https://pic1.afdiancdn.com/user/60049cc2831c11f0971352540025c377/avatar/a0f9693f8e28d482641a67de8fde3183_w1220_h1220_s241.jpeg"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "回首 已不在",
+          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/70d0f78b4bdd005b315c7df07e2c9dc0_w132_h132_s3.jpeg"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c4b309b8a69111f08d0352540025c377",
+          "name": "闪闪黄金令牌",
+          "price": 20.0,
+          "total_amount": 20.0,
+          "show_amount": 20.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_MwgF",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "紫雾",
+          "avatar": "https://pic1.afdiancdn.com/user/507a5e9831fc11f0b2b252540025c377/avatar/056ddd8c33dfda051ba2346a86bf7d14_w1440_h1440_s992.png"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c3a32536a69011f0906052540025c377",
+          "name": "红🐱帽",
+          "price": 10.45,
+          "total_amount": 10.45,
+          "show_amount": 10.45,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_365d5",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "莫弃",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "櫻下良奈",
+          "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/b87c71dcea014adeea5c5c26bb4081af_w100_h100_s5.jpeg"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "王百玔",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "柠枺",
+          "avatar": "https://pic1.afdiancdn.com/user/619ac1be2ef611eea2a052540025c377/avatar/a964ccf844edeaeeb028faa90cc846bb_w1080_h1080_s105.jpeg"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c4b309b8a69111f08d0352540025c377",
+          "name": "闪闪黄金令牌",
+          "price": 20.0,
+          "total_amount": 20.0,
+          "show_amount": 20.0,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "潇落满星",
+          "avatar": "https://pic1.afdiancdn.com/user/2b6e25a8e0d411f0a40352540025c377/avatar/60267cfefecd32a00cb5bb30194dbcd1_w1080_h1080_s138.jpeg"
+        },
+        "time": "2026/11/02",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "爱发电用户_95ba8",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        },
+        "time": "2026/11/01",
+        "plan": {
+          "id": "c1e7e62ea68f11f08f2a52540025c377",
+          "name": "咬过一口的青金石",
+          "price": 5.2,
+          "total_amount": 5.2,
+          "show_amount": 5.2,
+          "count": 1
+        }
+      },
+      {
+        "user": {
+          "name": "The_XiaoTianY",
+          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
+        },
+        "time": "2026/11/01",
         "plan": {
           "id": "c1e7e62ea68f11f08f2a52540025c377",
           "name": "咬过一口的青金石",
@@ -2267,36 +1817,6 @@
           "price": 10.45,
           "total_amount": 31.35,
           "show_amount": 31.35,
-          "count": 3
-        }
-      },
-      {
-        "user": {
-          "name": "爱发电用户_fc32f",
-          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
-        },
-        "time": "2026/08/26",
-        "plan": {
-          "id": "c1e7e62ea68f11f08f2a52540025c377",
-          "name": "咬过一口的青金石",
-          "price": 5.2,
-          "total_amount": 15.6,
-          "show_amount": 15.6,
-          "count": 3
-        }
-      },
-      {
-        "user": {
-          "name": "临时性永恒",
-          "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
-        },
-        "time": "2026/08/23",
-        "plan": {
-          "id": "c1e7e62ea68f11f08f2a52540025c377",
-          "name": "咬过一口的青金石",
-          "price": 5.2,
-          "total_amount": 15.6,
-          "show_amount": 15.6,
           "count": 3
         }
       },
