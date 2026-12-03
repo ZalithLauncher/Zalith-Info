@@ -1,0 +1,56 @@
+name: Mirror to Gitee
+
+on:
+  push:
+    branches: [main]
+  # 赞助数据由 GITHUB_TOKEN 推送且提交信息带 [skip ci]，不会触发 push 事件，需在其跑完后接续同步
+  workflow_run:
+    workflows: ["Update AFDian Sponsors"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+  # 兜底：某次同步失败后最迟 6 小时内补上
+  schedule:
+    - cron: '0 */6 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mirror-gitee
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Push to Gitee
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          GITEE_REPO: movtery/Zalith-Info
+        run: |
+          set -euo pipefail
+          if [ -z "${GITEE_TOKEN:-}" ]; then
+            echo "::error title=缺少 GITEE_TOKEN::在 Settings → Secrets and variables → Actions 添加 Gitee 私人令牌（仅 projects 权限）。"
+            exit 1
+          fi
+          echo "待同步的提交: $(git rev-parse --short HEAD)"
+          # 令牌经 credential helper 注入，避免出现在远端地址和错误日志里
+          credential_helper='!f() { echo username=oauth2; echo "password=${GITEE_TOKEN}"; }; f'
+          for attempt in 1 2 3; do
+            if git -c credential.helper= -c "credential.helper=${credential_helper}" \
+              push --force "https://gitee.com/${GITEE_REPO}.git" HEAD:refs/heads/main; then
+              echo "✅ 已同步到 Gitee"
+              exit 0
+            fi
+            echo "::warning title=推送失败::第 ${attempt} 次推送到 Gitee 失败"
+            sleep 15
+          done
+          exit 1
