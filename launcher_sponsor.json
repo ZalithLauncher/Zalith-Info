@@ -1,6 +1,27 @@
 {
   "sponsors": [
     {
+      "name": "L.L",
+      "time": "2026/12/03",
+      "identifier": "20261203100459989957551129765",
+      "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/b59de6e3d6e68d5f5feffc23921e178a_w100_h100_s2.jpeg",
+      "amount": 20.0
+    },
+    {
+      "name": "砚凛",
+      "time": "2026/12/02",
+      "identifier": "202612030006175798574913523",
+      "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/",
+      "amount": 20.0
+    },
+    {
+      "name": "yue",
+      "time": "2026/12/02",
+      "identifier": "202612022329511025110111415",
+      "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png",
+      "amount": 5.2
+    },
+    {
       "name": "爱发电用户_97b1b",
       "time": "2026/12/02",
       "identifier": "2026120220334557555310797",
