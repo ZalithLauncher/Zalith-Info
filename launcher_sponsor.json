@@ -1,6 +1,27 @@
 {
   "sponsors": [
     {
+      "name": "无名氏",
+      "time": "2026/12/03",
+      "identifier": "20261203190025575750571178923",
+      "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png",
+      "amount": 5.2
+    },
+    {
+      "name": "星辰",
+      "time": "2026/12/03",
+      "identifier": "202612031420515154102514581",
+      "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png",
+      "amount": 5.2
+    },
+    {
+      "name": "落白岸-LBA",
+      "time": "2026/12/03",
+      "identifier": "202612031300405656985425333",
+      "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/08befb268b783bee13bc60fec3142a76_w132_h132_s9.jpeg",
+      "amount": 5.2
+    },
+    {
       "name": "L.L",
       "time": "2026/12/03",
       "identifier": "20261203100459989957551129765",

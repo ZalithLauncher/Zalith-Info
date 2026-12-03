@@ -3,6 +3,51 @@
   "sponsors": [
     {
       "user": {
+        "name": "无名氏",
+        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
+      },
+      "time": "2026/12/03",
+      "plan": {
+        "id": "c1e7e62ea68f11f08f2a52540025c377",
+        "name": "咬过一口的青金石",
+        "price": 5.2,
+        "total_amount": 5.2,
+        "show_amount": 5.2,
+        "count": 1
+      }
+    },
+    {
+      "user": {
+        "name": "星辰",
+        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
+      },
+      "time": "2026/12/03",
+      "plan": {
+        "id": "c1e7e62ea68f11f08f2a52540025c377",
+        "name": "咬过一口的青金石",
+        "price": 5.2,
+        "total_amount": 5.2,
+        "show_amount": 5.2,
+        "count": 1
+      }
+    },
+    {
+      "user": {
+        "name": "落白岸-LBA",
+        "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/08befb268b783bee13bc60fec3142a76_w132_h132_s9.jpeg"
+      },
+      "time": "2026/12/03",
+      "plan": {
+        "id": "c1e7e62ea68f11f08f2a52540025c377",
+        "name": "咬过一口的青金石",
+        "price": 5.2,
+        "total_amount": 5.2,
+        "show_amount": 5.2,
+        "count": 1
+      }
+    },
+    {
+      "user": {
         "name": "L.L",
         "avatar": "https://pic1.afdiancdn.com/user/user_upload_osl/b59de6e3d6e68d5f5feffc23921e178a_w100_h100_s2.jpeg"
       },
