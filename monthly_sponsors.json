@@ -3,6 +3,51 @@
   "sponsors": [
     {
       "user": {
+        "name": "Femaple821",
+        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
+      },
+      "time": "2026/12/04",
+      "plan": {
+        "id": "c1e7e62ea68f11f08f2a52540025c377",
+        "name": "咬过一口的青金石",
+        "price": 5.2,
+        "total_amount": 5.2,
+        "show_amount": 5.2,
+        "count": 1
+      }
+    },
+    {
+      "user": {
+        "name": "爱发电用户_8pcV",
+        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
+      },
+      "time": "2026/12/04",
+      "plan": {
+        "id": "c1e7e62ea68f11f08f2a52540025c377",
+        "name": "咬过一口的青金石",
+        "price": 5.2,
+        "total_amount": 5.2,
+        "show_amount": 5.2,
+        "count": 1
+      }
+    },
+    {
+      "user": {
+        "name": "连菜",
+        "avatar": "https://pic1.afdiancdn.com/user/9b2e125a427c11f083c052540025c377/avatar/e1fd69b0e23358d619ea258feb2aad98_w684_h684_s138.jpeg"
+      },
+      "time": "2026/12/04",
+      "plan": {
+        "id": "c4b309b8a69111f08d0352540025c377",
+        "name": "闪闪黄金令牌",
+        "price": 20.0,
+        "total_amount": 60.0,
+        "show_amount": 60.0,
+        "count": 3
+      }
+    },
+    {
+      "user": {
         "name": "无名氏",
         "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
       },
