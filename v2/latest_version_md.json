@@ -1,58 +1,58 @@
 {
-  "code": 200051,
-  "version": "2.9.1",
-  "created_at": "2026-12-05T13:10:26Z",
+  "code": 200052,
+  "version": "2.9.2",
+  "created_at": "2026-12-06T11:12:52Z",
   "default_cloud_drive": {
     "language": "zh",
-    "link": "https://pan.quark.cn/s/967358be3e6c",
+    "link": "https://pan.quark.cn/s/57cb8881f8e2",
     "links": [
       {
         "name": "夸克网盘（无提取码）",
-        "link": "https://pan.quark.cn/s/967358be3e6c"
+        "link": "https://pan.quark.cn/s/57cb8881f8e2"
       }
     ]
   },
   "cloud_drives": [],
   "files": [
     {
-      "file_name": "ZalithLauncher-2.9.1-arm64-v8a.apk",
-      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.1/ZalithLauncher-2.9.1-arm64-v8a.apk",
+      "file_name": "ZalithLauncher-2.9.2-arm64-v8a.apk",
+      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-arm64-v8a.apk",
       "arch": "arm64",
-      "size": 183821360
+      "size": 183827988
     },
     {
-      "file_name": "ZalithLauncher-2.9.1-armeabi-v7a.apk",
-      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.1/ZalithLauncher-2.9.1-armeabi-v7a.apk",
+      "file_name": "ZalithLauncher-2.9.2-armeabi-v7a.apk",
+      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-armeabi-v7a.apk",
       "arch": "arm",
-      "size": 175862385
+      "size": 175863773
     },
     {
-      "file_name": "ZalithLauncher-2.9.1-x86.apk",
-      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.1/ZalithLauncher-2.9.1-x86.apk",
+      "file_name": "ZalithLauncher-2.9.2-x86.apk",
+      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-x86.apk",
       "arch": "x86",
-      "size": 164825635
+      "size": 164830107
     },
     {
-      "file_name": "ZalithLauncher-2.9.1-x86_64.apk",
-      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.1/ZalithLauncher-2.9.1-x86_64.apk",
+      "file_name": "ZalithLauncher-2.9.2-x86_64.apk",
+      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-x86_64.apk",
       "arch": "x86_64",
-      "size": 189686680
+      "size": 189694616
     },
     {
-      "file_name": "ZalithLauncher-2.9.1.apk",
-      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.1/ZalithLauncher-2.9.1.apk",
+      "file_name": "ZalithLauncher-2.9.2.apk",
+      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2.apk",
       "arch": "all",
-      "size": 367203011
+      "size": 367232483
     }
   ],
   "default_body": {
     "language": "en",
-    "markdown": "## Updates:\r- GP#2353: Added Gitee mirror fallback for update checks and sponsor lists (by @MovTery)\r- GP#2365: Corrected 155 translations across 14 languages (by @MovTery)\r\r## Refactors:\r- GP#2344: Refactored account login error recognition to provide more useful information whenever possible (by @MovTery)\r- GP#2346: Routed GLFW calls to pojavexec through Functions function pointers (by @MovTery)\r\r## Changes:\r- GP#2358: Modpack export now uses the Create Document flow to generate modpacks (by @MovTery)\r\r## Fixes:\r- GP#2342: Narrowed the intent-filter for modpack imports (by @MovTery)\r- GP#2343: Button click events on the home page card toolbar not working (by @MovTery)\r- GP#2354: Improved JNA native library downloads and fallback handling (by @MovTery)\r- GP#2355: Dialog height exceeding the screen on some devices (by @MovTery)\r- GP#2356: Fall back to an available Java environment when the current one is missing or corrupted (by @MovTery)\r- GP#2363: Updated SDL and fixed JNI registration and device enumeration issues (by @MovTery)\r- GP#2366: Tasks could not be interrupted after a file download timed out in some scenarios (by @MovTery)\r- GP#2366: Enabled the BMCLAPI mirror for NeoForge support libraries (by @MovTery)\r- GP#2367: Images not refreshing after the image file changes in some scenarios (by @MovTery)"
+    "markdown": "## Updates:\r- GP#2377: Optimized player model rendering performance, prioritizing GPU rendering (by @MovTery)\r\r## Changes:\r- GP#2382: Adjusted the design of the input field suggestion list on the Addon download page (by @MovTery)\r- GP#2383: Adjusted the quick download button layout on the Addon favorites page (by @MovTery)\r\r## Fixes:\r- GP#2377: Player models unable to load high-resolution textures (by @MovTery)\r- GP#2378: Fixed timing issues during launcher initialization (by @MovTery)\r- GP#2380: Incorrect version icon display on the main interface in RTL layouts (by @MovTery)\r- GP#2381: Reverted the experimental changes in 2.9.1 that caused the game to crash on some systems (by @Lo-quee)"
   },
   "bodies": [
     {
       "language": "zh",
-      "markdown": "## 更新发布页\r- [B站](https://www.bilibili.com/read/readlist/rl1103422)，[爱发电](https://ifdian.net/album/40422970d64c11f1a1cd5254001e7c00)，[GitHub](https://github.com/ZalithLauncher/ZalithLauncher2/releases)\r\r\r## 更新：\r- GP#2353：更新检查与赞助名单接入 Gitee 镜像源回退 (by @MovTery)\r- GP#2365：修正 14 种语言共 155 条翻译 (by @MovTery)\r\r\r## 重构：\r- GP#2344：重构账号登录报错识别，尽可能提供更多有效信息 (by @MovTery)\r- GP#2346：GLFW 对 pojavexec 的调用统一走 Functions 函数指针 (by @MovTery)\r\r\r## 调整：\r- GP#2358：导出整合包功能改用创建文档的形式生成整合包 (by @MovTery)\r\r\r## 修复：\r- GP#2342：收窄整合包导入的 intent-filter (by @MovTery)\r- GP#2343：主页卡片的工具条的按钮点击事件失效 (by @MovTery)\r- GP#2354：完善 JNA 原生库下载与回退 (by @MovTery)\r- GP#2355：部分设备上对话框的高度会超出屏幕 (by @MovTery)\r- GP#2356：Java 环境不存在、已损坏时，尝试回落到可用环境 (by @MovTery)\r- GP#2363：更新 SDL 并修复 JNI 注册与设备枚举问题 (by @MovTery)\r- GP#2366：部分场景下，下载文件超时后无法中断任务 (by @MovTery)\r- GP#2366：为 NeoForge 支持库启用 BMCLAPI 镜像 (by @MovTery)\r- GP#2367：图片文件变更后，部分场景下未刷新图片 (by @MovTery)\r"
+      "markdown": "## 更新发布页\r- [B站](https://www.bilibili.com/read/readlist/rl1103422)，[爱发电](https://ifdian.net/album/40422970d64c11f1a1cd5254001e7c00)，[GitHub](https://github.com/ZalithLauncher/ZalithLauncher2/releases)\r\r\r## 更新：\r- GP#2377：优化人物模型的渲染性能，优先使用 GPU 渲染 (by @MovTery)\r\r\r## 调整：\r- GP#2382：调整下载 Addon 页面的输入框推荐项列表设计 (by @MovTery)\r- GP#2383：调整收藏 Addon 页面的快捷下载按钮布局 (by @MovTery)\r\r\r## 修复：\r- GP#2377：人物模型无法加载高清贴图 (by @MovTery)\r- GP#2378：处理启动器初始化的时序问题 (by @MovTery)\r- GP#2380：RtL 布局中主界面版本图标显示错误 (by @MovTery)\r- GP#2381：回退 2.9.1 试错导致部分系统运行游戏崩溃的代码 (by @Lo-quee)\r"
     }
   ]
 }
