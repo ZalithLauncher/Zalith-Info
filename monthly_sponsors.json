@@ -3,6 +3,36 @@
   "sponsors": [
     {
       "user": {
+        "name": "7878big",
+        "avatar": "https://pic1.afdiancdn.com/user/fb62e2d2a21e11ed938652540025c377/avatar/5512a3604ffa4dc0b9e9427d5a97eb0f_w400_h386_s121.png"
+      },
+      "time": "2026/12/06",
+      "plan": {
+        "id": "",
+        "name": "自选金额",
+        "price": 5.0,
+        "total_amount": 5.0,
+        "show_amount": 5.0,
+        "count": 1
+      }
+    },
+    {
+      "user": {
+        "name": "爱发电用户_yRjq",
+        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
+      },
+      "time": "2026/12/06",
+      "plan": {
+        "id": "c1e7e62ea68f11f08f2a52540025c377",
+        "name": "咬过一口的青金石",
+        "price": 5.2,
+        "total_amount": 5.2,
+        "show_amount": 5.2,
+        "count": 1
+      }
+    },
+    {
+      "user": {
         "name": "爱发电用户_bde79",
         "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
       },
