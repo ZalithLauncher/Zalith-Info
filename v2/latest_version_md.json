@@ -1,58 +1,58 @@
 {
-  "code": 200052,
-  "version": "2.9.2",
-  "created_at": "2026-12-06T11:12:52Z",
+  "code": 200053,
+  "version": "2.9.3",
+  "created_at": "2026-12-12T11:48:32Z",
   "default_cloud_drive": {
     "language": "zh",
-    "link": "https://pan.quark.cn/s/57cb8881f8e2",
+    "link": "https://pan.quark.cn/s/7cc6292f2660",
     "links": [
       {
         "name": "夸克网盘（无提取码）",
-        "link": "https://pan.quark.cn/s/57cb8881f8e2"
+        "link": "https://pan.quark.cn/s/7cc6292f2660"
       }
     ]
   },
   "cloud_drives": [],
   "files": [
     {
-      "file_name": "ZalithLauncher-2.9.2-arm64-v8a.apk",
-      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-arm64-v8a.apk",
+      "file_name": "ZalithLauncher-2.9.3-arm64-v8a.apk",
+      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.3/ZalithLauncher-2.9.3-arm64-v8a.apk",
       "arch": "arm64",
-      "size": 183827988
+      "size": 183785364
     },
     {
-      "file_name": "ZalithLauncher-2.9.2-armeabi-v7a.apk",
-      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-armeabi-v7a.apk",
+      "file_name": "ZalithLauncher-2.9.3-armeabi-v7a.apk",
+      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.3/ZalithLauncher-2.9.3-armeabi-v7a.apk",
       "arch": "arm",
-      "size": 175863773
+      "size": 175820149
     },
     {
-      "file_name": "ZalithLauncher-2.9.2-x86.apk",
-      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-x86.apk",
+      "file_name": "ZalithLauncher-2.9.3-x86.apk",
+      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.3/ZalithLauncher-2.9.3-x86.apk",
       "arch": "x86",
-      "size": 164830107
+      "size": 164787183
     },
     {
-      "file_name": "ZalithLauncher-2.9.2-x86_64.apk",
-      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-x86_64.apk",
+      "file_name": "ZalithLauncher-2.9.3-x86_64.apk",
+      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.3/ZalithLauncher-2.9.3-x86_64.apk",
       "arch": "x86_64",
-      "size": 189694616
+      "size": 189651492
     },
     {
-      "file_name": "ZalithLauncher-2.9.2.apk",
-      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2.apk",
+      "file_name": "ZalithLauncher-2.9.3.apk",
+      "uri": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.3/ZalithLauncher-2.9.3.apk",
       "arch": "all",
-      "size": 367232483
+      "size": 367192487
     }
   ],
   "default_body": {
     "language": "en",
-    "markdown": "## Updates:\r- GP#2377: Optimized player model rendering performance, prioritizing GPU rendering (by @MovTery)\r\r## Changes:\r- GP#2382: Adjusted the design of the input field suggestion list on the Addon download page (by @MovTery)\r- GP#2383: Adjusted the quick download button layout on the Addon favorites page (by @MovTery)\r\r## Fixes:\r- GP#2377: Player models unable to load high-resolution textures (by @MovTery)\r- GP#2378: Fixed timing issues during launcher initialization (by @MovTery)\r- GP#2380: Incorrect version icon display on the main interface in RTL layouts (by @MovTery)\r- GP#2381: Reverted the experimental changes in 2.9.1 that caused the game to crash on some systems (by @Lo-quee)"
+    "markdown": "## Updates:\r- GP#2416: Added support for the PanVK custom Vulkan driver plugin (by @MovTery)\r\r## Refactors:\r- GP#2424: Reworked the content manager logic backend & minor operations no longer trigger full refreshes (by @MovTery)\r\r## Fixes:\r- GP#2400: Fixed SDL OpenGL ES context compatibility (by @MovTery)\r- GP#2401: Offline account UUIDs are no longer regenerated after changing the skin (by @MovTery)\r- GP#2421: Reverted the Compose BOM version to avoid multiple launcher issues (by @MovTery)"
   },
   "bodies": [
     {
       "language": "zh",
-      "markdown": "## 更新发布页\r- [B站](https://www.bilibili.com/read/readlist/rl1103422)，[爱发电](https://ifdian.net/album/40422970d64c11f1a1cd5254001e7c00)，[GitHub](https://github.com/ZalithLauncher/ZalithLauncher2/releases)\r\r\r## 更新：\r- GP#2377：优化人物模型的渲染性能，优先使用 GPU 渲染 (by @MovTery)\r\r\r## 调整：\r- GP#2382：调整下载 Addon 页面的输入框推荐项列表设计 (by @MovTery)\r- GP#2383：调整收藏 Addon 页面的快捷下载按钮布局 (by @MovTery)\r\r\r## 修复：\r- GP#2377：人物模型无法加载高清贴图 (by @MovTery)\r- GP#2378：处理启动器初始化的时序问题 (by @MovTery)\r- GP#2380：RtL 布局中主界面版本图标显示错误 (by @MovTery)\r- GP#2381：回退 2.9.1 试错导致部分系统运行游戏崩溃的代码 (by @Lo-quee)\r"
+      "markdown": "## 更新发布页\r- [B站](https://www.bilibili.com/read/readlist/rl1103422)，[爱发电](https://ifdian.net/album/40422970d64c11f1a1cd5254001e7c00)，[GitHub](https://github.com/ZalithLauncher/ZalithLauncher2/releases)\r\r\r## 更新：\r- GP#2416：支持 PanVK 自定义 Vulkan 驱动插件 (by @MovTery)\r\r\r## 重构：\r- GP#2424：重做内容管理器逻辑后端 & 小操作不进行全量刷新 (by @MovTery)\r\r\r## 修复：\r- GP#2400：修复 SDL OpenGL ES 上下文兼容性 (by @MovTery)\r- GP#2401：变更离线账号的皮肤后，UUID 不应重新生成 (by @MovTery)\r- GP#2421：回退库 compose bom 版本以避免大多数启动器问题 (by @MovTery)\r"
     }
   ]
 }
