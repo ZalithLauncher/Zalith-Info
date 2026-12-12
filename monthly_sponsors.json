@@ -3,6 +3,36 @@
   "sponsors": [
     {
       "user": {
+        "name": "爱发电用户_e5535",
+        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+      },
+      "time": "2026/12/12",
+      "plan": {
+        "id": "c1e7e62ea68f11f08f2a52540025c377",
+        "name": "咬过一口的青金石",
+        "price": 5.2,
+        "total_amount": 5.2,
+        "show_amount": 5.2,
+        "count": 1
+      }
+    },
+    {
+      "user": {
+        "name": "一只薯条呃",
+        "avatar": "https://pic1.afdiancdn.com/user/33ecf17cf62d11f1b3d052540083324c/avatar/1c49fa9f4f1ebbc0790a8d85e0fd78ea_w479_h355_s784.jpg.gif"
+      },
+      "time": "2026/12/12",
+      "plan": {
+        "id": "c1e7e62ea68f11f08f2a52540025c377",
+        "name": "咬过一口的青金石",
+        "price": 5.2,
+        "total_amount": 5.2,
+        "show_amount": 5.2,
+        "count": 1
+      }
+    },
+    {
+      "user": {
         "name": "Chernsti Dago",
         "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
       },
@@ -424,7 +454,7 @@
     {
       "user": {
         "name": "肉包狼里面有墨锋",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png"
+        "avatar": "https://pic1.afdiancdn.com/user/adbb313e227111f1ab6c52540025c377/avatar/700d64ffef7ae32d9eefa015e784d559_w1600_h1600_s761.png"
       },
       "time": "2026/12/05",
       "plan": {
