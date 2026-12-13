@@ -3,6 +3,21 @@
   "sponsors": [
     {
       "user": {
+        "name": "不想站哨",
+        "avatar": "https://pic1.afdiancdn.com/user/b259c954d14811f1b886525400c8052f/avatar/46aca5a1b4c92fcef2292c40b9ba7f31_w1725_h3749_s1451.jpeg"
+      },
+      "time": "2026/12/13",
+      "plan": {
+        "id": "c1e7e62ea68f11f08f2a52540025c377",
+        "name": "咬过一口的青金石",
+        "price": 5.2,
+        "total_amount": 5.2,
+        "show_amount": 5.2,
+        "count": 1
+      }
+    },
+    {
+      "user": {
         "name": "爱发电用户_c7707",
         "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
       },
