@@ -3,6 +3,21 @@
   "sponsors": [
     {
       "user": {
+        "name": "爱发电用户_tey7",
+        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
+      },
+      "time": "2026/12/16",
+      "plan": {
+        "id": "c4b309b8a69111f08d0352540025c377",
+        "name": "闪闪黄金令牌",
+        "price": 20.0,
+        "total_amount": 20.0,
+        "show_amount": 20.0,
+        "count": 1
+      }
+    },
+    {
+      "user": {
         "name": "不想站哨",
         "avatar": "https://pic1.afdiancdn.com/user/b259c954d14811f1b886525400c8052f/avatar/46aca5a1b4c92fcef2292c40b9ba7f31_w1725_h3749_s1451.jpeg"
       },
