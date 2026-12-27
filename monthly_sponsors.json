@@ -3,6 +3,21 @@
   "sponsors": [
     {
       "user": {
+        "name": "爱发电用户_dKhv",
+        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
+      },
+      "time": "2026/12/28",
+      "plan": {
+        "id": "c1e7e62ea68f11f08f2a52540025c377",
+        "name": "咬过一口的青金石",
+        "price": 5.2,
+        "total_amount": 5.2,
+        "show_amount": 5.2,
+        "count": 1
+      }
+    },
+    {
+      "user": {
         "name": "爱发电用户_KqBw",
         "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-orange.png"
       },
@@ -243,8 +258,8 @@
     },
     {
       "user": {
-        "name": "爱发电用户_287bd",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
+        "name": "人",
+        "avatar": "https://pic1.afdiancdn.com/user/287bde865be911f1bcd952540025c377/avatar/40cea72edeb09d663f447edd7525e291_w185_h181_s14.jpeg"
       },
       "time": "2026/12/17",
       "plan": {
