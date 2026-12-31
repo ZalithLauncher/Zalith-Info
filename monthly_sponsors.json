@@ -3,6 +3,21 @@
   "sponsors": [
     {
       "user": {
+        "name": "莫名。",
+        "avatar": "https://pic1.afdiancdn.com/user/b786cabce25f11f1a85d5254001e7c00/avatar/03d55834bccb4457653aae3b42eb1c94_w426_h426_s52.jpeg"
+      },
+      "time": "2026/12/31",
+      "plan": {
+        "id": "",
+        "name": "自选金额",
+        "price": 10.0,
+        "total_amount": 10.0,
+        "show_amount": 10.0,
+        "count": 1
+      }
+    },
+    {
+      "user": {
         "name": "亚伊诺",
         "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png"
       },
