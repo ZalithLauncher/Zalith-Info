@@ -3,6 +3,21 @@
   "sponsors": [
     {
       "user": {
+        "name": "贾维斯",
+        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png"
+      },
+      "time": "2027/01/02",
+      "plan": {
+        "id": "",
+        "name": "自选金额",
+        "price": 10.0,
+        "total_amount": 10.0,
+        "show_amount": 10.0,
+        "count": 1
+      }
+    },
+    {
+      "user": {
         "name": "爱发电用户_1e12a",
         "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/"
       },

@@ -1,6 +1,13 @@
 {
   "sponsors": [
     {
+      "name": "贾维斯",
+      "time": "2027/01/01",
+      "identifier": "20270102004228525348991454340",
+      "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png",
+      "amount": 10.0
+    },
+    {
       "name": "爱发电用户_1e12a",
       "time": "2027/01/01",
       "identifier": "20270101135744569998502202784",
